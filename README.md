@@ -1,6 +1,7 @@
 # Teleprompter VST3
 
 Plugin VST3 que muestra tu guion con scroll automático. No toca el audio.
+<img width="899" height="700" alt="{7AB6F0A7-B313-4BB6-9ACE-32109CA13B1B}" src="https://github.com/user-attachments/assets/c860b1bb-4110-456a-8f9a-85dbd40e9458" />
 
 ## Funciones
 - Pega tu guion con "Editar guion" (se guarda dentro del proyecto de tu DAW).
