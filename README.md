@@ -1,13 +1,13 @@
 # Teleprompter VST3
 
 Plugin VST3 que muestra tu guion con scroll automático. No toca el audio.
-<img width="899" height="700" alt="{7AB6F0A7-B313-4BB6-9ACE-32109CA13B1B}" src="https://github.com/user-attachments/assets/c860b1bb-4110-456a-8f9a-85dbd40e9458" />
 
 ## Funciones
 - Pega tu guion con "Editar guion" (se guarda dentro del proyecto de tu DAW).
 - Velocidad fija en líneas por minuto (slider) y tamaño de letra (slider).
 - "Resaltar línea actual": si lo activas, la línea que toca leer se ve brillante y el resto atenuado. Si lo desactivas, todo el texto se ve igual y simplemente va pasando.
 - Botones Reproducir/Pausa e Inicio. También puedes pulsar sobre el texto para pausar o reanudar, y usar la rueda del ratón para moverte.
+<img width="899" height="700" alt="{7AB6F0A7-B313-4BB6-9ACE-32109CA13B1B}" src="https://github.com/user-attachments/assets/e0ed4235-d95b-49de-b024-9685e285a552" />
 
 ## Compilar sin instalar nada (GitHub Actions)
 1. Crea un repositorio en GitHub y sube esta carpeta tal cual.
