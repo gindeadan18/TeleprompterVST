@@ -1,89 +1,91 @@
 <div align="center">
-
+ 
 # Teleprompter VST3
-
-**Телесуфлёр прямо в вашей DAW.** Читайте текст во время записи без отдельной программы и второго экрана.
-
-[English](README.md) · [Español](README.es.md) · **Русский**
-
-[![Скачать](https://img.shields.io/github/v/release/gindeadan18/TeleprompterVST?label=скачать&style=for-the-badge)](https://github.com/gindeadan18/TeleprompterVST/releases/latest)
-![Платформа](https://img.shields.io/badge/платформа-Windows%20x64-blue?style=for-the-badge)
-[![Лицензия](https://img.shields.io/github/license/gindeadan18/TeleprompterVST?label=лицензия&style=for-the-badge)](LICENSE)
-
-<img width="899" alt="Окно Teleprompter VST3 внутри DAW: текст прокручивается, текущая строка подсвечена" src="https://github.com/user-attachments/assets/e0ed4235-d95b-49de-b024-9685e285a552" />
-
+ 
+**A teleprompter that lives inside your DAW.** Read your script while you record, without a second app or a second screen.
+ 
+**English** · [Español](README.es.md) · [Русский](README.ru.md)
+ 
+[![Download](https://img.shields.io/github/v/release/gindeadan18/TeleprompterVST?label=download&style=for-the-badge)](https://github.com/gindeadan18/TeleprompterVST/releases/latest)
+[![Build](https://img.shields.io/github/actions/workflow/status/gindeadan18/TeleprompterVST/build.yml?style=for-the-badge)](https://github.com/gindeadan18/TeleprompterVST/actions)
+![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue?style=for-the-badge)
+[![License](https://img.shields.io/github/license/gindeadan18/TeleprompterVST?style=for-the-badge)](LICENSE)
+ 
+<img width="899" alt="Teleprompter VST3 window inside a DAW, showing the script scrolling with the current line highlighted" src="https://github.com/user-attachments/assets/e0ed4235-d95b-49de-b024-9685e285a552" />
+ 
 </div>
-
-## Зачем это нужно
-
-Если вы записываете озвучку, подкасты, аудиокниги или закадровый текст для YouTube в DAW, обычно приходится переключаться между DAW и отдельным приложением-суфлёром или держать перед собой распечатку. Этот плагин показывает текст в окне плагина, рядом с вашими дорожками. Звук он не обрабатывает: сигнал проходит без изменений.
-
-## Возможности
-
-- **Вставьте свой текст** кнопкой «Editar guion». Он сохраняется в проекте DAW и открывается вместе с сессией.
-- **Автопрокрутка с постоянной скоростью**: от 5 до 200 строк в минуту.
-- **Размер шрифта** от 20 до 140 px. Окно можно растянуть до 2400×1600.
-- **Подсветка текущей строки** (по желанию): строка, которую нужно читать, яркая, остальные приглушены.
-- **Кнопки воспроизведения/паузы и возврата в начало.** Клик по тексту ставит на паузу или продолжает, колесо мыши прокручивает вперёд и назад.
-- **Автоматизация:** скорость, размер и подсветка доступны как обычные параметры плагина, их можно автоматизировать в DAW.
-- **Никакого влияния на звук**: без обработки и без задержки.
-
-> Сейчас интерфейс на испанском. Элементы управления: *Editar guion* — редактировать текст, *Listo* — готово, *Reproducir / Pausa* — пуск / пауза, *Inicio* — в начало, *Resaltar línea actual* — подсвечивать текущую строку, *Velocidad* — скорость, *Tamaño* — размер.
-
-## Скачать и установить
-
-1. Скачайте последний `.zip` на странице **[Releases](https://github.com/gindeadan18/TeleprompterVST/releases/latest)**.
-2. Распакуйте архив и скопируйте папку `Teleprompter.vst3` в:
+ 
+## Why
+ 
+If you record voice-overs, podcasts, audiobooks or YouTube narration in a DAW, you usually end up juggling the DAW plus a separate teleprompter app or a printed script. This plugin puts the script in a plugin window, right next to your tracks. It doesn't process audio at all. It passes the signal through untouched.
+ 
+## Features
+ 
+- **Paste your script** with "Editar guion". It's saved inside your DAW project, so it reopens with the session.
+- **Auto-scroll at a fixed speed**, from 5 to 200 lines per minute.
+- **Adjustable font size** from 20 to 140 px. The window can be resized up to 2400×1600.
+- **Current-line highlight** (optional): the line to read is bright and the rest is dimmed.
+- **Play / Pause and Home** buttons. Click the text to pause or resume, and use the mouse wheel to move back and forth.
+- **Automatable parameters:** speed, size and highlight show up as normal plugin parameters, so you can automate them from the DAW.
+- **Zero impact on audio**: no processing and no added latency.
+ 
+> The interface is currently in Spanish. The controls are: *Editar guion* = Edit script, *Listo* = Done, *Reproducir / Pausa* = Play / Pause, *Inicio* = Back to start, *Resaltar línea actual* = Highlight current line, *Velocidad* = Speed, *Tamaño* = Size.
+ 
+## Download and install
+ 
+1. Download the latest `.zip` from **[Releases](https://github.com/gindeadan18/TeleprompterVST/releases/latest)**.
+2. Unzip it and copy the `Teleprompter.vst3` folder to:
    ```
    C:\Program Files\Common Files\VST3\
    ```
-   Windows запросит права администратора.
-3. Откройте DAW, пересканируйте плагины и добавьте **Teleprompter** как эффект на дорожку.
-
-**Совет:** поставьте плагин на дорожку, которую вы не записываете (или на пустую), и перетащите окно туда, куда вы смотрите во время записи.
-
-## Проверенные DAW
-
-| DAW | Статус |
+   Windows will ask for administrator permission.
+3. Open your DAW, rescan plugins and add **Teleprompter** as an effect on a track.
+ 
+**Tip:** put it on a track you're not recording (or on an empty track), then drag the plugin window to wherever you look while you record.
+ 
+## Tested DAWs
+ 
+| DAW | Status |
 |---|---|
-| Fender Studio Pro (ранее Studio One) | ✅ Работает |
-| REAPER | ✅ Работает |
-| FL Studio | ✅ Работает |
-| Ableton Live, Cubase, Bitwig и другие | Пока не проверено. Буду рад отзывам |
-
-Если попробуете в другой DAW, [создайте issue](https://github.com/gindeadan18/TeleprompterVST/issues) и напишите, работает ли.
-
-## Частые проблемы
-
-- **DAW не видит плагин:** убедитесь, что скопировали всю папку `Teleprompter.vst3` (а не один файл из неё), и принудительно пересканируйте плагины.
-- **Windows заблокировала файлы:** перед распаковкой нажмите правой кнопкой на `.zip` → *Свойства* → отметьте *Разблокировать* → *ОК*.
-- **Предупреждение антивируса:** плагин пока не подписан цифровой подписью. При желании можно собрать его самостоятельно из исходников (см. ниже).
-
-## Планы
-
-- [ ] Новый интерфейс
-- [ ] Поддержка macOS (VST3 / AU)
-
-Идеи и сообщения об ошибках — в [Issues](https://github.com/gindeadan18/TeleprompterVST/issues).
-
-## Сборка из исходников
-
-Сделано на [JUCE 8](https://juce.com/) и CMake. JUCE скачивается автоматически при конфигурации.
-
-**Требования:** Windows, Visual Studio 2022 (с компонентом «Разработка классических приложений на C++») и CMake 3.22+.
-
+| Fender Studio Pro (formerly Studio One) | ✅ Works |
+| REAPER | ✅ Works |
+| FL Studio | ✅ Works |
+| Ableton Live, Cubase, Bitwig, others | Not tested yet. Feedback welcome |
+ 
+If you try it in another DAW, please [open an issue](https://github.com/gindeadan18/TeleprompterVST/issues) to say whether it works.
+ 
+## Troubleshooting
+ 
+- **The DAW doesn't show the plugin:** check that you copied the whole `Teleprompter.vst3` folder (not just a file inside it), and force a plugin rescan.
+- **Windows blocked the files:** before unzipping, right-click the `.zip` → *Properties* → tick *Unblock* → *OK*.
+- **Antivirus warning:** the plugin isn't code-signed yet. You can build it yourself from the source (see below) if you prefer.
+ 
+## Roadmap
+ 
+- [ ] Redesigned interface
+- [ ] macOS support (VST3 / AU)
+ 
+Ideas and bug reports are welcome in [Issues](https://github.com/gindeadan18/TeleprompterVST/issues).
+ 
+## Build from source
+ 
+Built with [JUCE 8](https://juce.com/) and CMake. JUCE is downloaded automatically during configuration.
+ 
+**Requirements:** Windows, Visual Studio 2022 (with "Desktop development with C++") and CMake 3.22+.
+ 
 ```bash
 cmake -B build -G "Visual Studio 17 2022" -A x64
 cmake --build build --config Release --target Teleprompter_VST3
 ```
-
-Плагин появится в `build/Teleprompter_artefacts/Release/VST3/Teleprompter.vst3`.
-Цель `Teleprompter_Standalone` собирает отдельное приложение.
-
-GitHub Actions собирает каждый push. При отправке тега `v*` (например, `v1.0.0`) публикуется Release с прикреплённым `.zip`.
-
-## Лицензия
-
-[GNU AGPLv3](LICENSE). Можно свободно использовать, изменять и распространять. Если вы распространяете изменённую версию, она должна оставаться открытой под той же лицензией.
-
-VST — зарегистрированная торговая марка Steinberg Media Technologies GmbH.
+ 
+The plugin ends up in `build/Teleprompter_artefacts/Release/VST3/Teleprompter.vst3`.
+Build the `Teleprompter_Standalone` target to run it as a standalone app.
+ 
+Every push is also built by GitHub Actions. Pushing a `v*` tag (for example `v1.0.0`) publishes a Release with the `.zip` attached.
+ 
+## License
+ 
+[GNU AGPLv3](LICENSE). You can use, modify and share it freely. If you distribute a modified version, it must stay open source under the same license.
+ 
+VST is a registered trademark of Steinberg Media Technologies GmbH.
+ 
