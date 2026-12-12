@@ -1,31 +1,89 @@
+<div align="center">
+
 # Teleprompter VST3
 
-Plugin VST3 que muestra tu guion con scroll automático. No toca el audio.
+**Телесуфлёр прямо в вашей DAW.** Читайте текст во время записи без отдельной программы и второго экрана.
 
-## Funciones
-- Pega tu guion con "Editar guion" (se guarda dentro del proyecto de tu DAW).
-- Velocidad fija en líneas por minuto (slider) y tamaño de letra (slider).
-- "Resaltar línea actual": si lo activas, la línea que toca leer se ve brillante y el resto atenuado. Si lo desactivas, todo el texto se ve igual y simplemente va pasando.
-- Botones Reproducir/Pausa e Inicio. También puedes pulsar sobre el texto para pausar o reanudar, y usar la rueda del ratón para moverte.
-<img width="899" height="700" alt="{7AB6F0A7-B313-4BB6-9ACE-32109CA13B1B}" src="https://github.com/user-attachments/assets/e0ed4235-d95b-49de-b024-9685e285a552" />
+[English](README.md) · [Español](README.es.md) · **Русский**
 
-## Compilar sin instalar nada (GitHub Actions)
-1. Crea un repositorio en GitHub y sube esta carpeta tal cual.
-2. En la pestaña Actions espera a que termine "Build VST3 (Windows)".
-3. Descarga el artefacto "Teleprompter-VST3". Dentro está `Teleprompter.vst3`.
+[![Скачать](https://img.shields.io/github/v/release/gindeadan18/TeleprompterVST?label=скачать&style=for-the-badge)](https://github.com/gindeadan18/TeleprompterVST/releases/latest)
+![Платформа](https://img.shields.io/badge/платформа-Windows%20x64-blue?style=for-the-badge)
+[![Лицензия](https://img.shields.io/github/license/gindeadan18/TeleprompterVST?label=лицензия&style=for-the-badge)](LICENSE)
 
-## Compilar en tu PC (Windows)
-1. Instala Visual Studio 2022 (Community, con "Desarrollo para el escritorio con C++") y CMake.
-2. En una terminal, dentro de esta carpeta:
+<img width="899" alt="Окно Teleprompter VST3 внутри DAW: текст прокручивается, текущая строка подсвечена" src="https://github.com/user-attachments/assets/e0ed4235-d95b-49de-b024-9685e285a552" />
+
+</div>
+
+## Зачем это нужно
+
+Если вы записываете озвучку, подкасты, аудиокниги или закадровый текст для YouTube в DAW, обычно приходится переключаться между DAW и отдельным приложением-суфлёром или держать перед собой распечатку. Этот плагин показывает текст в окне плагина, рядом с вашими дорожками. Звук он не обрабатывает: сигнал проходит без изменений.
+
+## Возможности
+
+- **Вставьте свой текст** кнопкой «Editar guion». Он сохраняется в проекте DAW и открывается вместе с сессией.
+- **Автопрокрутка с постоянной скоростью**: от 5 до 200 строк в минуту.
+- **Размер шрифта** от 20 до 140 px. Окно можно растянуть до 2400×1600.
+- **Подсветка текущей строки** (по желанию): строка, которую нужно читать, яркая, остальные приглушены.
+- **Кнопки воспроизведения/паузы и возврата в начало.** Клик по тексту ставит на паузу или продолжает, колесо мыши прокручивает вперёд и назад.
+- **Автоматизация:** скорость, размер и подсветка доступны как обычные параметры плагина, их можно автоматизировать в DAW.
+- **Никакого влияния на звук**: без обработки и без задержки.
+
+> Сейчас интерфейс на испанском. Элементы управления: *Editar guion* — редактировать текст, *Listo* — готово, *Reproducir / Pausa* — пуск / пауза, *Inicio* — в начало, *Resaltar línea actual* — подсвечивать текущую строку, *Velocidad* — скорость, *Tamaño* — размер.
+
+## Скачать и установить
+
+1. Скачайте последний `.zip` на странице **[Releases](https://github.com/gindeadan18/TeleprompterVST/releases/latest)**.
+2. Распакуйте архив и скопируйте папку `Teleprompter.vst3` в:
    ```
-   cmake -B build -G "Visual Studio 17 2022" -A x64
-   cmake --build build --config Release --target Teleprompter_VST3
+   C:\Program Files\Common Files\VST3\
    ```
-3. El plugin queda en `build/Teleprompter_artefacts/Release/VST3/Teleprompter.vst3`.
-   (También puedes compilar el target `Teleprompter_Standalone` para probarlo como programa independiente.)
+   Windows запросит права администратора.
+3. Откройте DAW, пересканируйте плагины и добавьте **Teleprompter** как эффект на дорожку.
 
-## Instalar
-Copia `Teleprompter.vst3` a `C:\Program Files\Common Files\VST3\` (pide permisos de administrador), reinicia o reescanea plugins en tu DAW y añádelo como efecto en una pista.
+**Совет:** поставьте плагин на дорожку, которую вы не записываете (или на пустую), и перетащите окно туда, куда вы смотрите во время записи.
 
-## Uso en la DAW
-Abre la ventana del plugin y colócala en una pantalla o zona que veas al grabar. Pon el plugin en una pista que no grabes, para no cambiar tu audio.
+## Проверенные DAW
+
+| DAW | Статус |
+|---|---|
+| Fender Studio Pro (ранее Studio One) | ✅ Работает |
+| REAPER | ✅ Работает |
+| FL Studio | ✅ Работает |
+| Ableton Live, Cubase, Bitwig и другие | Пока не проверено. Буду рад отзывам |
+
+Если попробуете в другой DAW, [создайте issue](https://github.com/gindeadan18/TeleprompterVST/issues) и напишите, работает ли.
+
+## Частые проблемы
+
+- **DAW не видит плагин:** убедитесь, что скопировали всю папку `Teleprompter.vst3` (а не один файл из неё), и принудительно пересканируйте плагины.
+- **Windows заблокировала файлы:** перед распаковкой нажмите правой кнопкой на `.zip` → *Свойства* → отметьте *Разблокировать* → *ОК*.
+- **Предупреждение антивируса:** плагин пока не подписан цифровой подписью. При желании можно собрать его самостоятельно из исходников (см. ниже).
+
+## Планы
+
+- [ ] Новый интерфейс
+- [ ] Поддержка macOS (VST3 / AU)
+
+Идеи и сообщения об ошибках — в [Issues](https://github.com/gindeadan18/TeleprompterVST/issues).
+
+## Сборка из исходников
+
+Сделано на [JUCE 8](https://juce.com/) и CMake. JUCE скачивается автоматически при конфигурации.
+
+**Требования:** Windows, Visual Studio 2022 (с компонентом «Разработка классических приложений на C++») и CMake 3.22+.
+
+```bash
+cmake -B build -G "Visual Studio 17 2022" -A x64
+cmake --build build --config Release --target Teleprompter_VST3
+```
+
+Плагин появится в `build/Teleprompter_artefacts/Release/VST3/Teleprompter.vst3`.
+Цель `Teleprompter_Standalone` собирает отдельное приложение.
+
+GitHub Actions собирает каждый push. При отправке тега `v*` (например, `v1.0.0`) публикуется Release с прикреплённым `.zip`.
+
+## Лицензия
+
+[GNU AGPLv3](LICENSE). Можно свободно использовать, изменять и распространять. Если вы распространяете изменённую версию, она должна оставаться открытой под той же лицензией.
+
+VST — зарегистрированная торговая марка Steinberg Media Technologies GmbH.
