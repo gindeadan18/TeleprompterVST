@@ -10,8 +10,12 @@
 [![Build](https://img.shields.io/github/actions/workflow/status/gindeadan18/TeleprompterVST/build.yml?style=for-the-badge)](https://github.com/gindeadan18/TeleprompterVST/actions)
 ![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue?style=for-the-badge)
 [![License](https://img.shields.io/github/license/gindeadan18/TeleprompterVST?style=for-the-badge)](LICENSE)
- 
-<img width="899" alt="Teleprompter VST3 window inside a DAW, showing the script scrolling with the current line highlighted" src="https://github.com/user-attachments/assets/e0ed4235-d95b-49de-b024-9685e285a552" />
+
+
+
+https://github.com/user-attachments/assets/fb7a856d-6a3f-442b-a055-fe7ad6c1bbe8
+
+
  
 </div>
  
